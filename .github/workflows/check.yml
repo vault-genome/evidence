@@ -32,5 +32,11 @@ jobs:
           git show "$BEFORE:MANIFEST.sha256" | LC_ALL=C sort > "$RUNNER_TEMP/before"
           LC_ALL=C sort MANIFEST.sha256 | LC_ALL=C comm -23 "$RUNNER_TEMP/before" - | tee "$RUNNER_TEMP/gone"
           test ! -s "$RUNNER_TEMP/gone"
+      - name: the product, whose pages these link to
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          repository: vault-genome/vaultgenome-core
+          path: .product
+          persist-credentials: false
       - name: every file is as the manifest and the record's own lists say, every link leads somewhere, and no file holds a key
-        run: python3 tools/check.py
+        run: python3 tools/check.py --product .product
