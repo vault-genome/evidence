@@ -39,7 +39,18 @@ The kit that made `runs/<kit>/` is `scripts/hardware-test/<kit>/` in the product
 
 ## What is in place of what
 
-The user's name on the computer a run was started from, and that computer's address, are not in the record: `~`, `(owner)`, `<scratch>` and `<runner>` stand where they stood. No record holds a private key. The tokens in a run's configuration were made for that run and opened only its machines, which are gone.
+The user's name on the computer a run was started from, that computer's address, and the numbers of the account at Amazon and of the subscription at Azure are not in the records. What stands in their place says what it was:
+
+| In the record | What stood there |
+| --- | --- |
+| `~`, `(owner)`, `<scratch>`, `<repo>`, `(an account of whoever runs the kit)` | a user's name, or a folder on the computer the run was started from |
+| `<runner>`, `<operator-address>` | that computer's address |
+| `<account>`, `<redacted>`, `<subscription>` | the number of the account or of the subscription, or Amazon's identifier of a role or of its temporary key |
+| `<parent-address>`, `<authority-address>` | the address of a machine of the run |
+| `<redacted: the laptop ssh public key>` | the public key that opened the run's machines |
+| `<PCR3 withheld: …>` | PCR3 of an enclave at Amazon: it measures the name of a role, and the account's number is in that |
+
+No record holds a private key. The tokens in a run's configuration were made for that run and opened only its machines, which are gone.
 
 ## License
 
