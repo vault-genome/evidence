@@ -16,13 +16,21 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 2
           persist-credentials: false
       - name: a record stays as it was, and where it was
         shell: bash
+        env:
+          # what the push or the pull request begins from; the commit before this one for a new branch
+          BEFORE: ${{ github.event.pull_request.base.sha || github.event.before }}
         run: |
-          git show HEAD^:MANIFEST.sha256 | sort > "$RUNNER_TEMP/before"
-          sort MANIFEST.sha256 | comm -23 "$RUNNER_TEMP/before" - | tee "$RUNNER_TEMP/gone"
+          if [ -z "${BEFORE//0/}" ]; then
+            git fetch -q --depth 2 origin "$GITHUB_SHA"
+            BEFORE=$(git rev-parse HEAD^)
+          else
+            git fetch -q --depth 1 origin "$BEFORE"
+          fi
+          git show "$BEFORE:MANIFEST.sha256" | LC_ALL=C sort > "$RUNNER_TEMP/before"
+          LC_ALL=C sort MANIFEST.sha256 | LC_ALL=C comm -23 "$RUNNER_TEMP/before" - | tee "$RUNNER_TEMP/gone"
           test ! -s "$RUNNER_TEMP/gone"
-      - name: every file is as the manifest and the record's own lists say, and holds no key
+      - name: every file is as the manifest and the record's own lists say, every link leads somewhere, and no file holds a key
         run: python3 tools/check.py

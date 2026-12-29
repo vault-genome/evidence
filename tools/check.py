@@ -9,16 +9,20 @@
     are there, with the bytes they had when the list was made: a log that went
     on after it begins with them. What a list names and the record does not
     hold is told in tools/not-kept.json, with the reason;
+  - every link of a page leads to a file or a folder that is here, and, with
+    a checkout of the product beside it, to one that is there;
   - no file holds a private key.
 
-    python3 tools/check.py             check
-    python3 tools/check.py --manifest  write MANIFEST.sha256 anew
+    python3 tools/check.py                check
+    python3 tools/check.py --product DIR  check the links to the product as well
+    python3 tools/check.py --manifest     write MANIFEST.sha256 anew
 """
 import hashlib, json, os, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 LINE = re.compile(r"([0-9a-f]{64}) [ *](.+)")
 LIST = re.compile(r"(?i)sha256sums(\.txt)?")
+PRODUCT = re.compile(r"https://github\.com/vault-genome/vaultgenome-core/(blob|tree)/([^/]+)/(.+)")
 # The header alone is a string that every TLS library holds; a key has its bytes after it.
 KEY = re.compile(rb"-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----(?:\\n|\s)+(?:[A-Za-z-]+: [^\n]*\n|\s)*[A-Za-z0-9+/=]{32}")
 
@@ -39,6 +43,35 @@ def began_with(data, want):
         if h.hexdigest() == want:
             return True
     return hashlib.sha256(data).hexdigest() == want
+
+
+def anchors(page):
+    text = re.sub(r"(?ms)^```.*?^```", "", page)
+    heads = (re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", h.replace("`", "")) for h in re.findall(r"(?m)^#{1,6}\s+(.+?)\s*$", text))
+    return {re.sub(r"[^\w\- ]", "", h).strip().lower().replace(" ", "-") for h in heads} | set(re.findall(r'<a id="([^"]+)"', page))
+
+
+def links(product):
+    """The links of this repository's own pages, each that leads nowhere."""
+    pages = [ROOT / "README.md"] + [p for top in ("claims", "releases", "reviews") for p in sorted((ROOT / top).glob("*.md"))]
+    count, faults = 0, []
+    for p in pages:
+        text = p.read_text()
+        for target in re.findall(r"\]\(([^)\s]+)\)", re.sub(r"(?ms)^```.*?^```", "", text)):
+            path, _, anchor = target.partition("#")
+            m = PRODUCT.fullmatch(path)
+            if m and m[2] != "main" or not m and re.match(r"[a-z]+:", target):
+                continue  # a page of a release, or of somebody else
+            if m and not product:
+                continue
+            count += 1
+            to = pathlib.Path(product, m[3]) if m else (p.parent / path if path else p)
+            there = to.is_dir() if m and m[1] == "tree" else to.is_file() if m else to.exists()
+            if not there:
+                faults.append(f"{p.relative_to(ROOT)}: a link to nothing: {target}")
+            elif anchor and to.suffix == ".md" and anchor not in anchors(to.read_text()):
+                faults.append(f"{p.relative_to(ROOT)}: a link to no heading: {target}")
+    return count, faults
 
 
 def main():
@@ -84,9 +117,11 @@ def main():
                     faults.append(f"{file}: as its list says; tools/not-kept.json says otherwise")
             elif not told:
                 faults.append(f"{file}: {'other bytes than' if file in sums else 'not here, and'} its record's list names")
+    linked, astray = links(sys.argv[2] if sys.argv[1:2] == ["--product"] else None)
+    faults += astray
     for f in sorted(faults):
         print("FAULT", f)
-    print(f"{len(sums)} files, {named} named by the records' own lists, {len(faults)} fault{'' if len(faults) == 1 else 's'}")
+    print(f"{len(sums)} files, {named} named by the records' own lists, {linked} links of its pages, {len(faults)} fault{'' if len(faults) == 1 else 's'}")
     return 1 if faults else 0
 
 
