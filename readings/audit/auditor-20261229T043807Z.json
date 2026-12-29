@@ -1,0 +1,720 @@
+{
+  "cases": 89,
+  "generated_at": "2026-12-29T04:38:16Z",
+  "results": [
+    {
+      "case": "genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip a4ac7c6dddcb…)",
+      "auditor_python": "ok (5 events, tip a4ac7c6dddcb…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 29,
+      "product_acpctl": "ok (29 events, tip baaf4e51a60e…)",
+      "auditor_python": "ok (29 events, tip baaf4e51a60e…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 35,
+      "product_acpctl": "ok (35 events, tip 316deaa201b9…)",
+      "auditor_python": "ok (35 events, tip 316deaa201b9…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-4/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 27,
+      "product_acpctl": "ok (27 events, tip f6aca353537a…)",
+      "auditor_python": "ok (27 events, tip f6aca353537a…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-alone/20261129T012108Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip e4958409a2c7…)",
+      "auditor_python": "ok (5 events, tip e4958409a2c7…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-alone/20261129T012108Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 17,
+      "product_acpctl": "ok (17 events, tip 3e1b5eae2645…)",
+      "auditor_python": "ok (17 events, tip 3e1b5eae2645…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-alone/20261129T012108Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 18cad9a69247…)",
+      "auditor_python": "ok (5 events, tip 18cad9a69247…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine, no event:runs/authority-quorum/replace-alone/20261129T012108Z/custodian-4/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "ok (0 events, no tip)",
+      "auditor_python": "ok (0 events, no tip)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-stranger/20261129T015539Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip dc7b64b04bd8…)",
+      "auditor_python": "ok (5 events, tip dc7b64b04bd8…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-stranger/20261129T015539Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 25,
+      "product_acpctl": "ok (25 events, tip b316e8758eae…)",
+      "auditor_python": "ok (25 events, tip b316e8758eae…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-stranger/20261129T015539Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 25,
+      "product_acpctl": "ok (25 events, tip 1102b0a3fce2…)",
+      "auditor_python": "ok (25 events, tip 1102b0a3fce2…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/replace-stranger/20261129T015539Z/custodian-4/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 7,
+      "product_acpctl": "ok (7 events, tip 68afeb3dc883…)",
+      "auditor_python": "ok (7 events, tip 68afeb3dc883…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/20261128T183822Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 06eb48eb3988…)",
+      "auditor_python": "ok (5 events, tip 06eb48eb3988…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/20261128T183822Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 14,
+      "product_acpctl": "ok (14 events, tip 8bc4d549b4b9…)",
+      "auditor_python": "ok (14 events, tip 8bc4d549b4b9…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/20261128T183822Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 14,
+      "product_acpctl": "ok (14 events, tip 99bbe30efe56…)",
+      "auditor_python": "ok (14 events, tip 99bbe30efe56…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/alone/20261128T194935Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 7239eda5b5c8…)",
+      "auditor_python": "ok (5 events, tip 7239eda5b5c8…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/alone/20261128T194935Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip db6777b6d88c…)",
+      "auditor_python": "ok (11 events, tip db6777b6d88c…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/alone/20261128T194935Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 21,
+      "product_acpctl": "ok (21 events, tip 55c271d1ffb6…)",
+      "auditor_python": "ok (21 events, tip 55c271d1ffb6…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/behind/20261128T203913Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 4,
+      "product_acpctl": "ok (4 events, tip 9e86199223cd…)",
+      "auditor_python": "ok (4 events, tip 9e86199223cd…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/behind/20261128T203913Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip 2540efc8eba7…)",
+      "auditor_python": "ok (10 events, tip 2540efc8eba7…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/behind/20261128T203913Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip 979408b697c0…)",
+      "auditor_python": "ok (10 events, tip 979408b697c0…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/follows/20261129T003513Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 14,
+      "product_acpctl": "ok (14 events, tip 34f82fd31c10…)",
+      "auditor_python": "ok (14 events, tip 34f82fd31c10…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/follows/20261129T003513Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 15,
+      "product_acpctl": "ok (15 events, tip 3b7c0b9a2e2e…)",
+      "auditor_python": "ok (15 events, tip 3b7c0b9a2e2e…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/follows/20261129T003513Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 14,
+      "product_acpctl": "ok (14 events, tip dc942657d441…)",
+      "auditor_python": "ok (14 events, tip dc942657d441…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/quarantine/20261128T212349Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 1469bfccbcff…)",
+      "auditor_python": "ok (5 events, tip 1469bfccbcff…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/quarantine/20261128T212349Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip 12af4eacc639…)",
+      "auditor_python": "ok (11 events, tip 12af4eacc639…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/quarantine/20261128T212349Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip bc51becc2a3f…)",
+      "auditor_python": "ok (11 events, tip bc51becc2a3f…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/rearmed/20261128T225019Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 246dbe4c39ee…)",
+      "auditor_python": "ok (5 events, tip 246dbe4c39ee…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/rearmed/20261128T225019Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 15,
+      "product_acpctl": "ok (15 events, tip 93923a19a193…)",
+      "auditor_python": "ok (15 events, tip 93923a19a193…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/rearmed/20261128T225019Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 15,
+      "product_acpctl": "ok (15 events, tip 2205ffad0b51…)",
+      "auditor_python": "ok (15 events, tip 2205ffad0b51…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/replace/20261128T171901Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip c435cd0fd6b6…)",
+      "auditor_python": "ok (5 events, tip c435cd0fd6b6…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/replace/20261128T171901Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 29,
+      "product_acpctl": "ok (29 events, tip 47695319ab72…)",
+      "auditor_python": "ok (29 events, tip 47695319ab72…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/replace/20261128T171901Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 35,
+      "product_acpctl": "ok (35 events, tip 098dcf15cc81…)",
+      "auditor_python": "ok (35 events, tip 098dcf15cc81…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/replace/20261128T171901Z/custodian-4/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 27,
+      "product_acpctl": "ok (27 events, tip c7d890d2c6a5…)",
+      "auditor_python": "ok (27 events, tip c7d890d2c6a5…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/restart/20261128T221804Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip e9234adc1c15…)",
+      "auditor_python": "ok (5 events, tip e9234adc1c15…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/restart/20261128T221804Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip 9b416069648f…)",
+      "auditor_python": "ok (11 events, tip 9b416069648f…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/restart/20261128T221804Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip be4637af4143…)",
+      "auditor_python": "ok (11 events, tip be4637af4143…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/word/20261128T232600Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 7,
+      "product_acpctl": "ok (7 events, tip 378d4068dbf1…)",
+      "auditor_python": "ok (7 events, tip 378d4068dbf1…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/word/20261128T232600Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 33,
+      "product_acpctl": "ok (33 events, tip f2f7ebe3c04c…)",
+      "auditor_python": "ok (33 events, tip f2f7ebe3c04c…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/authority-quorum/three-clouds/word/20261128T232600Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 30,
+      "product_acpctl": "ok (30 events, tip c91851afcc4a…)",
+      "auditor_python": "ok (30 events, tip c91851afcc4a…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/closed-turn/20261118T014101Z/authority/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip 4557d2db70c9…)",
+      "auditor_python": "ok (10 events, tip 4557d2db70c9…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/closed-turn/negative/20261118T012234Z/authority/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 4,
+      "product_acpctl": "ok (4 events, tip 3465785b4e37…)",
+      "auditor_python": "ok (4 events, tip 3465785b4e37…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/failover-region-loss/20260930T194321Z/authority/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 3488b31cb8c4…)",
+      "auditor_python": "ok (5 events, tip 3488b31cb8c4…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/failover-region-loss/20261016T210544Z/authority/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 16f6058b2db4…)",
+      "auditor_python": "ok (5 events, tip 16f6058b2db4…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/failover-region-loss/20261017T140018Z/authority/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip bf6fa91841c5…)",
+      "auditor_python": "ok (5 events, tip bf6fa91841c5…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/failover-region-loss/20261024T000020Z/authority/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 01bc94b7e231…)",
+      "auditor_python": "ok (5 events, tip 01bc94b7e231…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/cut/20261227T071648Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip 0c6791b13969…)",
+      "auditor_python": "ok (10 events, tip 0c6791b13969…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/cut/20261227T071648Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip f0d7edb8b86b…)",
+      "auditor_python": "ok (10 events, tip f0d7edb8b86b…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/cut/20261227T071648Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip 9c15945fd28a…)",
+      "auditor_python": "ok (11 events, tip 9c15945fd28a…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/lift/20261227T045136Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 1ad5cd9127b1…)",
+      "auditor_python": "ok (5 events, tip 1ad5cd9127b1…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/lift/20261227T045136Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 7347e04d17d4…)",
+      "auditor_python": "ok (5 events, tip 7347e04d17d4…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/lift/20261227T045136Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 6,
+      "product_acpctl": "ok (6 events, tip d40d3f4a5f87…)",
+      "auditor_python": "ok (6 events, tip d40d3f4a5f87…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/lift/20261228T162617Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip f73f7c96d2c7…)",
+      "auditor_python": "ok (5 events, tip f73f7c96d2c7…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/lift/20261228T162617Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 7c720846382d…)",
+      "auditor_python": "ok (5 events, tip 7c720846382d…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/lift/20261228T162617Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip 414e75730104…)",
+      "auditor_python": "ok (5 events, tip 414e75730104…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/renew/20261227T052054Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 16,
+      "product_acpctl": "ok (16 events, tip bee8d6a6fe23…)",
+      "auditor_python": "ok (16 events, tip bee8d6a6fe23…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/renew/20261227T052054Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 16,
+      "product_acpctl": "ok (16 events, tip 64003a71608b…)",
+      "auditor_python": "ok (16 events, tip 64003a71608b…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/renew/20261227T052054Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 16,
+      "product_acpctl": "ok (16 events, tip 9f03077e3c3d…)",
+      "auditor_python": "ok (16 events, tip 9f03077e3c3d…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/replace/20261227T084737Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 20,
+      "product_acpctl": "ok (20 events, tip 5003d2e7bce6…)",
+      "auditor_python": "ok (20 events, tip 5003d2e7bce6…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/replace/20261227T084737Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 20,
+      "product_acpctl": "ok (20 events, tip c76226b33f2b…)",
+      "auditor_python": "ok (20 events, tip c76226b33f2b…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/replace/20261227T084737Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 3,
+      "product_acpctl": "ok (3 events, tip 4b4202aae032…)",
+      "auditor_python": "ok (3 events, tip 4b4202aae032…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/replace/20261227T084737Z/reserve-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 15,
+      "product_acpctl": "ok (15 events, tip 5976d9a31606…)",
+      "auditor_python": "ok (15 events, tip 5976d9a31606…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/ring/20261227T055351Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 37,
+      "product_acpctl": "ok (37 events, tip 2c9edf404879…)",
+      "auditor_python": "ok (37 events, tip 2c9edf404879…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/ring/20261227T055351Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 37,
+      "product_acpctl": "ok (37 events, tip 96c60b4db7d5…)",
+      "auditor_python": "ok (37 events, tip 96c60b4db7d5…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/ring/20261227T055351Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 38,
+      "product_acpctl": "ok (38 events, tip 118909207f2f…)",
+      "auditor_python": "ok (38 events, tip 118909207f2f…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/split/20261227T081326Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 14,
+      "product_acpctl": "ok (14 events, tip cbb35c8f040b…)",
+      "auditor_python": "ok (14 events, tip cbb35c8f040b…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/split/20261227T081326Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip 9a46712b1560…)",
+      "auditor_python": "ok (10 events, tip 9a46712b1560…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/split/20261227T081326Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 15,
+      "product_acpctl": "ok (15 events, tip 22f65f959fe8…)",
+      "auditor_python": "ok (15 events, tip 22f65f959fe8…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stale/20261227T092000Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip 2724fb2d642d…)",
+      "auditor_python": "ok (11 events, tip 2724fb2d642d…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stale/20261227T092000Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip 8ab95bdcf3a2…)",
+      "auditor_python": "ok (11 events, tip 8ab95bdcf3a2…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stale/20261227T092000Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 11,
+      "product_acpctl": "ok (11 events, tip d9cd80a553d3…)",
+      "auditor_python": "ok (11 events, tip d9cd80a553d3…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stop/20261227T042025Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 4,
+      "product_acpctl": "ok (4 events, tip 101773f278af…)",
+      "auditor_python": "ok (4 events, tip 101773f278af…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stop/20261227T042025Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 5,
+      "product_acpctl": "ok (5 events, tip f40ebc2f5d6e…)",
+      "auditor_python": "ok (5 events, tip f40ebc2f5d6e…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stop/20261227T042025Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 6,
+      "product_acpctl": "ok (6 events, tip 5218f347d670…)",
+      "auditor_python": "ok (6 events, tip 5218f347d670…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stranger/20261227T074957Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip 4c3329823e6f…)",
+      "auditor_python": "ok (10 events, tip 4c3329823e6f…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stranger/20261227T074957Z/custodian-2/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip b62ea52f62de…)",
+      "auditor_python": "ok (10 events, tip b62ea52f62de…)",
+      "tips_equal": true
+    },
+    {
+      "case": "genuine:runs/fleet-ring/three-clouds/stranger/20261227T074957Z/custodian-3/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 10,
+      "product_acpctl": "ok (10 events, tip f69060997eae…)",
+      "auditor_python": "ok (10 events, tip f69060997eae…)",
+      "tips_equal": true
+    },
+    {
+      "case": "written:ed25519",
+      "suite": "ed25519",
+      "events": 9,
+      "product_acpctl": "ok (9 events, tip 35cf40f3000c…)",
+      "auditor_python": "ok (9 events, tip 35cf40f3000c…)",
+      "tips_equal": true
+    },
+    {
+      "case": "written:ecdsa-p384-sha384",
+      "suite": "ecdsa-p384-sha384",
+      "events": 9,
+      "product_acpctl": "ok (9 events, tip 034e59b48983…)",
+      "auditor_python": "ok (9 events, tip 034e59b48983…)",
+      "tips_equal": true
+    },
+    {
+      "case": "written:ml-dsa-87",
+      "suite": "ml-dsa-87",
+      "events": 9,
+      "product_acpctl": "ok (9 events, tip 2c251fc3ea81…)",
+      "auditor_python": "refused: public key: not implemented in this tool (unsupported public key algorithm)",
+      "tips_equal": false,
+      "note": "ML-DSA-87: the auditor's tool does not implement the suite and says so"
+    },
+    {
+      "case": "written, no event:ed25519",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "ok (0 events, no tip)",
+      "auditor_python": "ok (0 events, no tip)",
+      "tips_equal": true
+    },
+    {
+      "case": "written, no event:ecdsa-p384-sha384",
+      "suite": "ecdsa-p384-sha384",
+      "events": 0,
+      "product_acpctl": "ok (0 events, no tip)",
+      "auditor_python": "ok (0 events, no tip)",
+      "tips_equal": true
+    },
+    {
+      "case": "written, no event:ml-dsa-87",
+      "suite": "ml-dsa-87",
+      "events": 0,
+      "product_acpctl": "ok (0 events, no tip)",
+      "auditor_python": "refused: public key: not implemented in this tool (unsupported public key algorithm)",
+      "tips_equal": false,
+      "note": "ML-DSA-87: the auditor's tool does not implement the suite and says so"
+    },
+    {
+      "case": "mutant:kind:written:ed25519",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "refused: event #1: structural[field_value_invalid]: audit_event: unknown kind",
+      "auditor_python": "refused: event #1 (evt-0002): hash does not match the canonical bytes",
+      "tips_equal": false
+    },
+    {
+      "case": "mutant:signature:written:ed25519",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "refused: event #0: integrity[signature_invalid]: crypto: ed25519 signature verification failed",
+      "auditor_python": "refused: event #0 (evt-0001): signature does not verify",
+      "tips_equal": false
+    },
+    {
+      "case": "mutant:prev_hash:written:ed25519",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "refused: event #2: prev_hash does not link to event #1",
+      "auditor_python": "refused: event #2 (evt-0003): prev_hash does not link to the previous event",
+      "tips_equal": false
+    },
+    {
+      "case": "mutant:kind:genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "refused: event #1: structural[field_value_invalid]: audit_event: unknown kind",
+      "auditor_python": "refused: event #1 (xcc-evt-0000000000000002): hash does not match the canonical bytes",
+      "tips_equal": false
+    },
+    {
+      "case": "mutant:signature:genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "refused: event #0: integrity[signature_invalid]: crypto: ed25519 signature verification failed",
+      "auditor_python": "refused: event #0 (xcc-evt-0000000000000001): signature does not verify",
+      "tips_equal": false
+    },
+    {
+      "case": "mutant:prev_hash:genuine:runs/authority-quorum/replace/20261129T023549Z/custodian-1/xcc-audit.db",
+      "suite": "ed25519",
+      "events": 0,
+      "product_acpctl": "refused: event #2: prev_hash does not link to event #1",
+      "auditor_python": "refused: event #2 (xcc-evt-0000000000000003): prev_hash does not link to the previous event",
+      "tips_equal": false
+    }
+  ]
+}

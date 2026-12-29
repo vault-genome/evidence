@@ -1,9 +1,17 @@
 {
-  "runs/azure-deploy/20261028T210406Z/deploy.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
-  "runs/azure-deploy/20261028T215840Z/deploy.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
-  "runs/azure-deploy/20261028T215840Z/refused-host.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
-  "runs/gcp-sev-snp/returnpath-rats/20261017T123758Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
-  "runs/gcp-sev-snp/returnpath-rats/20261020T224352Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
-  "runs/gcp-sev-snp/returnpath-rats/20261023T220010Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
-  "runs/gcp-tdx/capture/20260916T031937Z/q1.layout.txt": "written again from q1.quote.bin by the script beside it; the list has the sum of the first one"
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-a/snpguest/derived-vcek-2.bin": "a key derived from the chip's, the same on every EC2 host of the capture: not published",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-a/snpguest/derived-vcek.bin": "a key derived from the chip's, the same on every EC2 host of the capture: not published",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-a/snpguest/snpguest": "the snpguest program, v0.11.0; its SHA-256 is in snpguest/snpguest.sha256",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-b/snpguest/derived-vcek-2.bin": "a key derived from the chip's, the same on every EC2 host of the capture: not published",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-b/snpguest/derived-vcek.bin": "a key derived from the chip's, the same on every EC2 host of the capture: not published",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-b/snpguest/snpguest": "the snpguest program, v0.11.0; its SHA-256 is in snpguest/snpguest.sha256",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-c/snpguest/derived-vcek.bin": "a key derived from the chip's, the same on every EC2 host of the capture: not published",
+ "runs/aws-sev-snp/capture/20261029T155800Z/host-c/snpguest/snpguest": "the snpguest program, v0.11.0; its SHA-256 is in snpguest/snpguest.sha256",
+ "runs/azure-deploy/20261028T210406Z/deploy.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
+ "runs/azure-deploy/20261028T215840Z/deploy.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
+ "runs/azure-deploy/20261028T215840Z/refused-host.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
+ "runs/gcp-sev-snp/returnpath-rats/20261017T123758Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
+ "runs/gcp-sev-snp/returnpath-rats/20261020T224352Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
+ "runs/gcp-sev-snp/returnpath-rats/20261023T220010Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
+ "runs/gcp-tdx/capture/20260916T031937Z/q1.layout.txt": "written again from q1.quote.bin by the script beside it; the list has the sum of the first one"
 }

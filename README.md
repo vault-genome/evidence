@@ -6,14 +6,15 @@ The measurements behind [Vault Genome](https://github.com/vault-genome/vaultgeno
 | --- | --- |
 | [`runs/`](runs) | runs on hardware: `runs/<kit>/<UTC time of the run>/`, with the case between them where a kit has several; the captures of `aws-nitro` and `azure-sgx` stand by machine |
 | [`proofs/`](proofs) | what ProVerif printed for the models of the protocols |
+| [`readings/`](readings) | what verifiers written apart from each other read from the same records: AMD's reports, by the product, Google's go-sev-guest and VirTEE's snpguest; audit logs, by the product and the auditor's own verifier |
 | [`releases/`](releases) | a release's files, images and servers, each with its record |
-| [`MANIFEST.sha256`](MANIFEST.sha256) | the SHA-256 of every file of `runs/` and `proofs/` |
+| [`MANIFEST.sha256`](MANIFEST.sha256) | the SHA-256 of every file of `runs/`, `proofs/` and `readings/` |
 
 Which claim rests on which run is in the product's [`VERIFIABLE-CLAIMS.md`](https://github.com/vault-genome/vaultgenome-core/blob/main/VERIFIABLE-CLAIMS.md).
 
 ## Check a record
 
-Every file against the manifest, and every record against the lists of sums it carries:
+Records are added, never changed or moved. Every file against the manifest, and every record against the lists of sums it carries:
 
 ```bash
 git clone https://github.com/vault-genome/evidence && cd evidence

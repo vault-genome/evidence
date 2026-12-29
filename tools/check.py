@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 """Holds this repository to what it says of itself, and names each fault:
 
-  - MANIFEST.sha256 names every file under runs/ and proofs/, each with its
-    sum, and no other;
+  - MANIFEST.sha256 names every file under runs/, proofs/ and readings/, each
+    with its sum, and no other;
   - a record's own list of sums (sha256sums.txt, SHA256SUMS) names files that
     are there, with the bytes they had when the list was made: a log that went
     on after it begins with them. What a list names and the record does not
@@ -24,7 +24,7 @@ KEY = re.compile(rb"-----BEGIN (?:[A-Z0-9]+ )*PRIVATE KEY-----(?:\\n|\s)+(?:[A-Z
 
 
 def files():
-    for top in ("runs", "proofs"):
+    for top in ("runs", "proofs", "readings"):
         for folder, _, names in os.walk(ROOT / top):
             for name in names:
                 p = pathlib.Path(folder, name)
@@ -86,7 +86,7 @@ def main():
                 faults.append(f"{file}: {'other bytes than' if file in sums else 'not here, and'} its record's list names")
     for f in sorted(faults):
         print("FAULT", f)
-    print(f"{len(sums)} files, {named} named by the records' own lists, {len(faults)} faults")
+    print(f"{len(sums)} files, {named} named by the records' own lists, {len(faults)} fault{'' if len(faults) == 1 else 's'}")
     return 1 if faults else 0
 
 
