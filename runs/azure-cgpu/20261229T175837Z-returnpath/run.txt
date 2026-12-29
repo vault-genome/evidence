@@ -1,0 +1,7 @@
+tree 70ab76961ce36f512a67f55bff7c15dc19d50c2a
+stamp 20261229T175837Z
+profile general
+signature_suite ed25519
+fips 0
+gofips140 
+go go1.27.5

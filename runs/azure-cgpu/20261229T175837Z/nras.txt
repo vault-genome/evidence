@@ -1,0 +1,2 @@
+overall: {'iss': 'https://nras.attestation.nvidia.com', 'x-nvidia-ver': '4.0', 'x-nvidia-overall-att-result': True, 'eat_nonce': 'b2af3fcd9d0ceb0029acc52850127ff93d4c037f0944584e188ca8160071c451', 'exp': 1798571265}
+GPU-0: {'measres': 'success', 'x-nvidia-gpu-attestation-report-nonce-match': True, 'x-nvidia-gpu-driver-version': '595.112.13', 'x-nvidia-gpu-vbios-version': '96.00.9F.00.04', 'hwmodel': 'GH100', 'secboot': True, 'dbgstat': 'disabled', 'x-nvidia-gpu-arch-check': True, 'x-nvidia-error-details': None}

@@ -1,0 +1,12 @@
+== 18:15:16 inputs
+== 18:15:16 provision (keygen); the pins start as placeholders
+== 18:15:16 the key files sealed to the vTPM (ADR 0023): sagvd's and acp-compute's seeds and the session sealing key, in place
+== 18:15:17 identities: each daemon reads the launch measurement from the vTPM's HCL report
+== 18:15:17 the escrow key sealed to the guest's vTPM (ADR 0022): made in sagvd's process, sealed under this boot's PCR policy, opened once to prove it, re-sealed through the recovery ceremony
+== 18:15:18 the genome trained here, sealed for sagvd
+== 18:15:18 sagvd on the confidential GPU VM
+== 18:15:19 a worker that is not the pinned identity: refused at the Return Path handshake, on the record
+== 18:15:22 acp-compute on the confidential GPU VM, the door on the H100
+== 18:15:23 the gate job over the Return Path: the genome restored on the H100
+== 18:16:22 the manifests the verifiers fetched (rim-cache: the RIM service's responses, public)
+== 18:16:22 metrics; stop both; verify the audit log with the published key
