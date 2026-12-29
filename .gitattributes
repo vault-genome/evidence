@@ -1,0 +1,2 @@
+# The bytes of a record are the record: no line ending is changed on the way.
+* -text

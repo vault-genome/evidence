@@ -1,0 +1,4 @@
+    binary inside = release asset (3ad90180393fd7bbdf7c9f625750e0d37c02c9b1403f85fc08cb743f181a15b9)
+    binary inside = release asset (842416d51bd3005e7d417ce71937abed5e2bb85c16b2b3fdcdad0adb15e6330b)
+    binary inside = release asset (c6e4d7b6cb69fc1366c689510015430b169b2510926e1fd91551496f8e063145)
+    binary inside = release asset (ddebcc4321f9c83e13ca6980c74deb2b6ce2618eb441d167bb2ca659f60c1e58)

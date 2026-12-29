@@ -1,0 +1,6 @@
+sagvd: ready
+acp-compute: ok
+● sagvd.service - Vault Genome authority (sagvd), release v0.16.0
+     Active: active (running) since Tue 2026-12-29 04:05:32 UTC; 9s ago
+● acp-compute.service - Vault Genome worker (acp-compute), release v0.16.0
+     Active: active (running) since Tue 2026-12-29 04:05:32 UTC; 9s ago

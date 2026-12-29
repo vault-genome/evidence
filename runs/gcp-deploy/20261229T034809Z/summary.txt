@@ -1,0 +1,9 @@
+release=v0.16.0
+platform=sev-snp
+instance=vg-button-20261229t034809z
+zone=us-central1-c
+project=rats-probe
+stamp=20261229T034809Z
+events_after_first_job=16
+events_after_reboot_and_second_job=32
+deploy_seconds=238

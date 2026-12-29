@@ -1,0 +1,17 @@
+{
+  "status": "ok",
+  "handshake_request_id": "xcc-req-632c1beaf0fe45848ada8825d72474c9",
+  "handshake_audit_id": "xcc-evt-0000000000000001",
+  "attestation_audit_id": "xcc-evt-0000000000000002",
+  "key_release_audit_id": "xcc-evt-0000000000000003",
+  "destination_measurement_hex": "b75f6e56a86f413908335199014c353d8351d223b0acae723433333caaa34b4b8b14aa232372d1ac0544e157dd057bf7",
+  "recipient_key_sha256": "541d5d765bbed8e93debebc55a25f6e296220e47d49acb31bc72841e89376c3f",
+  "recipient_key_suite": "hpke-p384-v2",
+  "crypto_profile": "fips",
+  "policy_version": "e2e-policy-v1;revocation=1",
+  "token_id": "xcc-dec-d59f2c2261fd1290c2b8a2f3a1df4127",
+  "dispatched_at": "2026-12-29T02:53:49.183Z",
+  "audit_chain_length": 3,
+  "audit_tip": "419fa5937c2d459136855350b76792b0cee1272c3cdcdc01baed09df0ef187fb",
+  "operator_stop_serial": 1
+}

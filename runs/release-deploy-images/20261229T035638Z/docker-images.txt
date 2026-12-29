@@ -1,0 +1,2 @@
+sha256:2f59cad99b6ebc5c3959ef9d793351e17b740b69f47dd6b4e6ecceef552e0dc6 [ghcr.io/vault-genome/sagvd:i-was-a-digest] [ghcr.io/vault-genome/sagvd@sha256:2f59cad99b6ebc5c3959ef9d793351e17b740b69f47dd6b4e6ecceef552e0dc6] 65532:65532 [/usr/local/bin/sagvd]
+sha256:19b56d8072681a3d257cbf495c36c73adfce0bc47b7297d5d2ddf812d10e26ff [ghcr.io/vault-genome/acp-compute:i-was-a-digest] [ghcr.io/vault-genome/acp-compute@sha256:19b56d8072681a3d257cbf495c36c73adfce0bc47b7297d5d2ddf812d10e26ff] 65532:65532 [/usr/local/bin/acp-compute]

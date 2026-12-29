@@ -1,0 +1,43 @@
+# Vault Genome — evidence
+
+The measurements behind [Vault Genome](https://github.com/vault-genome/vaultgenome-core), as the machines wrote them: chip reports, signed receipts and policies, audit logs, console output, timings.
+
+| | |
+| --- | --- |
+| [`runs/`](runs) | runs on hardware: `runs/<kit>/<UTC time of the run>/`, with the case between them where a kit has several; the captures of `aws-nitro` and `azure-sgx` stand by machine |
+| [`proofs/`](proofs) | what ProVerif printed for the models of the protocols |
+| [`releases/`](releases) | a release's files, images and servers, each with its record |
+| [`MANIFEST.sha256`](MANIFEST.sha256) | the SHA-256 of every file of `runs/` and `proofs/` |
+
+Which claim rests on which run is in the product's [`VERIFIABLE-CLAIMS.md`](https://github.com/vault-genome/vaultgenome-core/blob/main/VERIFIABLE-CLAIMS.md).
+
+## Check a record
+
+Every file against the manifest, and every record against the lists of sums it carries:
+
+```bash
+git clone https://github.com/vault-genome/evidence && cd evidence
+python3 tools/check.py
+```
+
+An audit log, with the auditor's verifier, which shares no code with the product:
+
+```bash
+pip install vaultgenome
+R=runs/fleet-ring/three-clouds/ring/20261227T055351Z/custodian-1
+vaultgenome-audit --audit $R/xcc-audit.db --audit-pubkey $R/audit-public-key.pem --audit-kid custodian-1-audit
+```
+
+A chip's report, with any verifier: the product's [conformance corpus](https://github.com/vault-genome/vaultgenome-core/tree/main/test/corpus/sev-snp) is made of AMD's reports from these records, each with what a verifier must read from it.
+
+## Repeat a run
+
+The kit that made `runs/<kit>/` is `scripts/hardware-test/<kit>/` in the product's repository, with what it needs, what it does and how long it takes.
+
+## What is in place of what
+
+The user's name on the computer a run was started from, and that computer's address, are not in the record: `~`, `(owner)`, `<scratch>` and `<runner>` stand where they stood. No record holds a private key. The tokens in a run's configuration were made for that run and opened only its machines, which are gone.
+
+## License
+
+[AGPL-3.0-or-later](LICENSE), as the product.

@@ -1,0 +1,9 @@
+release=v0.16.0
+platform=tdx
+instance=vg-button-20261229t034818z
+zone=us-central1-c
+project=rats-probe
+stamp=20261229T034818Z
+events_after_first_job=17
+events_after_reboot_and_second_job=33
+deploy_seconds=290

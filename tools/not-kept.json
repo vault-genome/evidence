@@ -1,0 +1,9 @@
+{
+  "runs/azure-deploy/20261028T210406Z/deploy.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
+  "runs/azure-deploy/20261028T215840Z/deploy.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
+  "runs/azure-deploy/20261028T215840Z/refused-host.out": "not kept; runner.log, summary.txt and the guest's own record say what it said",
+  "runs/gcp-sev-snp/returnpath-rats/20261017T123758Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
+  "runs/gcp-sev-snp/returnpath-rats/20261020T224352Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
+  "runs/gcp-sev-snp/returnpath-rats/20261023T220010Z/runner/veraison-src.tgz": "Veraison's own sources; runner/veraison-sources.txt names their commits",
+  "runs/gcp-tdx/capture/20260916T031937Z/q1.layout.txt": "written again from q1.quote.bin by the script beside it; the list has the sum of the first one"
+}

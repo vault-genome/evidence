@@ -1,0 +1,4 @@
+instance=vg-keyrelease-20261229t025200z
+zone=us-central1-b
+machine=n2d-standard-2
+captured=20261229T025200Z
