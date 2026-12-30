@@ -1,0 +1,38 @@
+{
+  "signing_kid": "acp-compute-worker-demo",
+  "signing_public_key_hex": "665c08869292ccd56010488c78782447f2e423b5eb5e9c92c5560749950158e8",
+  "signing_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAZlwIhpKSzNVgEEiMeHgkR/LkI7XrXpySxVYHSZUBWOg=\n-----END PUBLIC KEY-----\n",
+  "signing_signature_suite": "ed25519",
+  "tee_provider": "azure-sev-snp",
+  "tee_measurement_hex": "6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48",
+  "sealer": "tpm2",
+  "fips140": {
+    "enabled": false,
+    "enforced": false,
+    "version": "latest"
+  },
+  "vtpm": {
+    "pcrs": [
+      "sha256:0,1,2,3,4,5,6,7,8,9,11,12,13,14"
+    ],
+    "pcr_digest_hex": "332c86aa0a5b829eadc7c4c5f91e14218131e849d4161b591a8fa77c088cb336"
+  },
+  "sev_snp_policy": {
+    "bulletins_read_on": "2026-12-25",
+    "floors": {
+      "Bergamo/Siena": "snp 0x1b microcode 0x1b, mitigation vector bits 0x3, alias check, ECC",
+      "Genoa": "snp 0x1b microcode 0x56, mitigation vector bits 0x3, alias check, ECC",
+      "Genoa-X": "snp 0x1b microcode 0x51, mitigation vector bits 0x3, alias check, ECC",
+      "Milan": "bootloader 0x3 snp 0x1e microcode 0xde, mitigation vector bits 0x42, alias check, ECC",
+      "Milan-X": "bootloader 0x3 snp 0x1e microcode 0x47, mitigation vector bits 0x42, alias check, ECC",
+      "Turin": "snp 0x6 microcode 0x75, mitigation vector bits 0x237, ECC",
+      "Turin Dense": "snp 0x6 microcode 0x66, mitigation vector bits 0x237, ECC"
+    },
+    "accept_without": [
+      "AMD-SB-3037",
+      "AMD-SB-3038",
+      "AMD-SB-3059",
+      "AMD-SB-3061"
+    ]
+  }
+}

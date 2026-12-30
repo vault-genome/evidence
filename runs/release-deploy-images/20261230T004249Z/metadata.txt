@@ -1,0 +1,5 @@
+instance=vg-images-20261230t003947z
+zone=us-central1-c
+machine=n2d-standard-4
+captured=20261230T004249Z
+release=v0.17.0

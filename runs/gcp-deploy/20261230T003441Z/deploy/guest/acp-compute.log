@@ -1,0 +1,16 @@
+Started acp-compute.service - Vault Genome worker (acp-compute), release v0.17.0.
+{"time":"2026-12-30T00:38:58.121834186Z","level":"INFO","msg":"acp-compute starting","version":"v0.17.0","commit":"bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295","config_path":"/etc/vaultgenome/acp-compute.json","vault_address":"127.0.0.1:9443","workload_descriptor":"acp-compute-gcp-deploy-v1"}
+{"time":"2026-12-30T00:38:59.316313677Z","level":"INFO","msg":"worker signing identity","kid":"acp-compute-worker-demo","pubkey_hex":"a076fb60db18263b6b11a1242b6673d719272499d0421f70f0e0c0782dd44b07"}
+{"time":"2026-12-30T00:38:59.316350151Z","level":"INFO","msg":"acp-compute tee.provider auto: the family is the host's to say","resolved_from":"tdx_guest","tee_provider":"gcp-tdx"}
+{"time":"2026-12-30T00:38:59.316377095Z","level":"INFO","msg":"worker TEE identity","tee_provider":"gcp-tdx","measurement_hex":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_provider":"gcp-tdx","peer_verifier":"builtin"}
+{"time":"2026-12-30T00:38:59.316385905Z","level":"INFO","msg":"genome door","command":["/var/lib/vaultgenome/venv/bin/python3","-m","vg_genome","door","--stdin-genome","--base","/var/lib/vaultgenome/base","--device","cpu"],"timeout_seconds":300}
+{"time":"2026-12-30T00:38:59.899646136Z","level":"INFO","msg":"health server listening","addr":"127.0.0.1:9082"}
+{"time":"2026-12-30T00:39:00.42007025Z","level":"INFO","msg":"return-path session opened","peer_measurement":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_evidence_type":"application/vnd.veraison.tsm-report+json","peer_evidence_bytes":10704,"handshake_ms":512,"ready_at":"2026-12-30T00:39:00.419819072Z"}
+{"time":"2026-12-30T00:39:05.424166354Z","level":"INFO","msg":"return-path session opened","peer_measurement":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_evidence_type":"application/vnd.veraison.tsm-report+json","peer_evidence_bytes":10704,"handshake_ms":106,"ready_at":"2026-12-30T00:39:05.423996538Z"}
+Stopping acp-compute.service - Vault Genome worker (acp-compute), release v0.17.0...
+{"time":"2026-12-30T00:39:05.42573925Z","level":"INFO","msg":"acp-compute stopped"}
+acp-compute.service: Deactivated successfully.
+Stopped acp-compute.service - Vault Genome worker (acp-compute), release v0.17.0.
+acp-compute.service: Consumed 5.022s CPU time.
+Started acp-compute.service - Vault Genome worker (acp-compute), release v0.17.0.
+{"time":"2026-12-30T00:39:08.535639773Z","level":"INFO","msg":"acp-compute starting","version":"v0.17.0","commit":"bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295","config_path":"/etc/vaultgenome/acp-compute.json","vault_address":"127.0.0.1:9443","workload_descriptor":"acp-compute-gcp-deploy-v1"}

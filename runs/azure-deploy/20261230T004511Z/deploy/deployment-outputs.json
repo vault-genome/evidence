@@ -1,0 +1,18 @@
+{
+  "bootLogCommand": {
+    "type": "String",
+    "value": "az vm boot-diagnostics get-boot-log-uris -g vg-button-20261230t004511z -n vaultgenome --query serialConsoleLogBlobUri -o tsv | xargs curl -s"
+  },
+  "publicIp": {
+    "type": "String",
+    "value": "20.71.120.26"
+  },
+  "sshCommand": {
+    "type": "String",
+    "value": "ssh vgadmin@20.71.120.26"
+  },
+  "stamp": {
+    "type": "String",
+    "value": "20261230T004511Z"
+  }
+}

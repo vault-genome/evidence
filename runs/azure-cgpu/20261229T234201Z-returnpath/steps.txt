@@ -1,0 +1,39 @@
+profile=general
+signature_suite=ed25519
+== 23:59:47 inputs
+== 23:59:47 provision (keygen); the pins start as placeholders
+== 23:59:48 the key files sealed to the vTPM (ADR 0023): sagvd's and acp-compute's seeds and the session sealing key, in place
+sagvd seal-keys exit=0
+acp-compute seal-keys exit=0
+== 23:59:48 identities: each daemon reads the launch measurement from the vTPM's HCL report
+sagvd identity exit=0
+acp-compute identity exit=0
+vault_boot=b0f7d2b006e9523c92581ad036248ed6a4d19a1d726473676c9c77ec068bc531 worker_boot=b0f7d2b006e9523c92581ad036248ed6a4d19a1d726473676c9c77ec068bc531
+vault_measurement=6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48
+worker_measurement=6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48
+sagvd crypto_profile=general kem_suites=hpke-x25519-v2,hpke-p384-v2,hpke-mlkem768-v2,hpke-mlkem1024-p384-v2,hpke-xwing-v2
+sagvd signature_suite=ed25519 signature_suites=ed25519,ecdsa-p384-sha384,ml-dsa-87
+sagvd authority_signature_suite=ed25519 audit_signature_suite=ed25519
+sagvd fips140 enabled=false enforced=false version=latest
+acp-compute signing_signature_suite=ed25519
+acp-compute fips140 enabled=false enforced=false version=latest
+== 23:59:49 the escrow key sealed to the guest's vTPM (ADR 0022): made in sagvd's process, sealed under this boot's PCR policy, opened once to prove it, re-sealed through the recovery ceremony
+escrow-provision exit=0 tee=azure-cgpu
+escrow re-provision exit=0 re-provisioned escrow_key=b1d89331d5c3e03e source=stdin (want b1d89331d5c3e03e)
+== 23:59:50 the genome trained here, sealed for sagvd
+seal exit=0
+== 23:59:50 sagvd on the confidential GPU VM
+sagvd ready after 1s
+== 23:59:51 a worker that is not the pinned identity: refused at the Return Path handshake, on the record
+rogue refused after 3s
+== 23:59:54 acp-compute on the confidential GPU VM, the door on the H100
+session opened after 1s
+== 23:59:56 the gate job over the Return Path: the genome restored on the H100
+job_id=0c61e3eca70df05e6a5e313dfda3afe9
+job status=succeeded after 56s
+gate_level=EXACT door=pinned replay rung=0 fixtures=16 n_exact=16 max_abs_err=0 signer=sagvd-authority-e2e
+== 00:00:54 the manifests the verifiers fetched (rim-cache: the RIM service's responses, public)
+== 00:00:54 metrics; stop both; verify the audit log with the published key
+audit verify exit=0
+audit suite=ed25519 events=17
+== RETURNPATH DONE

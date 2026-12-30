@@ -1,0 +1,1 @@
+{"ok":true,"audit_path":"audit/returnpath-audit.db","archive_dir":"audit/archive","signature_suite":"ed25519","event_count":17,"tip":"4304b66b495636636f421c86b73eccf0b81918824a2ec9014c570d19f01e4770","segments":[{"path":"audit/returnpath-audit.db","first_index":0,"events":17,"tip":"4304b66b495636636f421c86b73eccf0b81918824a2ec9014c570d19f01e4770","live":true}]}

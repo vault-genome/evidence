@@ -1,0 +1,74 @@
+== 23:52:25 the guest
+
+==============NVSMI CONF-COMPUTE LOG==============
+
+    CC State                   : ON
+    Multi-GPU Mode             : None
+    CPU CC Capabilities        : AMD SEV-SNP(vTOM Mode)
+    GPU CC Capabilities        : CC Capable
+    CC GPUs Ready State        : Ready
+
+CPU CC capabilities: AMD SEV-SNP(vTOM Mode)
+
+Confidential Compute GPUs Ready state: ready
+
+== 23:52:26 vTPM: the HCL report (NV index 0x01400001) = SEV-SNP report + runtime data
+{
+ "hcl_bytes": 2900,
+ "hcl_header_hex": "48434c4102000000a50900000200000000000000000000000000000000000000",
+ "runtime_header": {
+  "data_size": 1253,
+  "version": 1,
+  "report_type": 2,
+  "hash_type": 1,
+  "payload_size": 1233
+ },
+ "report_data_is_sha256_of_runtime_data": true,
+ "report_data_hex": "dd8a53fbf11b820feeee8a3bcaf5e8ffcae294ebbddb68b34128561af1c9446d0000000000000000000000000000000000000000000000000000000000000000",
+ "snp": {
+  "version": 5,
+  "policy_hex": "1f00030000000000",
+  "measurement_hex": "6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48",
+  "chip_id_hex": "af6b4cc9ae4b47f78ec4a6faff15a7b58f7a49cfaf5e1702108da54c8d85566d5570ecf4ee877769d9aca0f5e45e810620cb51acfcc9ae298a1e72abee318de4",
+  "reported_tcb_hex": "0a00000000001b58",
+  "vmpl": 0,
+  "signature_algo": 1
+ },
+ "runtime_keys": [
+  {
+   "kid": "HCLAkPub",
+   "kty": "RSA",
+   "ops": [
+    "sign"
+   ]
+  },
+  {
+   "kid": "HCLEkPub",
+   "kty": "RSA",
+   "ops": [
+    "encrypt"
+   ]
+  }
+ ],
+ "vm_configuration": {
+  "console-enabled": true,
+  "root-cert-thumbprint": "6nZZnYaJc4KqUZ_yvA-mucFdYNouvlPnITnNMXsHl-0",
+  "secure-boot": true,
+  "tpm-enabled": true,
+  "tpm-persisted": true,
+  "hardware-sealing-policy": "hash",
+  "vmUniqueId": "9695AE16-3BF9-492C-A424-0297B17D6C43"
+ }
+}
+== 23:52:29 this chip's VCEK and chain from Azure IMDS (THIM)
+THIM: tcbm 581B00000000000A cacheTTL None vcek bytes 1879 chain bytes 4602
+== 23:52:29 vTPM: the HCL attestation key and two quotes with our nonces
+persistent handles: ['0x81000001', '0x81000003', '0x81000004'] | HCLAkPub matches 0x81000003
+Verified OK
+== 23:52:29 the H100: its report over nonce 1, and NVIDIA's word on it
+overall: {'iss': 'https://nras.attestation.nvidia.com', 'x-nvidia-ver': '4.0', 'x-nvidia-overall-att-result': True, 'eat_nonce': 'f51d639e19b05249d614988481cd47899f88a1a13ddf4986d6fb7d7558f1c29a', 'exp': 1798591950}
+GPU-0: {'measres': 'success', 'x-nvidia-gpu-attestation-report-nonce-match': True, 'x-nvidia-gpu-driver-version': '595.112.13', 'x-nvidia-gpu-vbios-version': '96.00.9F.00.04', 'hwmodel': 'GH100', 'secboot': True, 'dbgstat': 'disabled', 'x-nvidia-gpu-arch-check': True, 'x-nvidia-error-details': None}
+== 23:52:31 the 7B genome path on the confidential GPU
+2.14.1+cu126 12.6 NVIDIA H100 NVL 99456909312
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Fetching 14 files:   7%|▋         | 1/14 [00:00<00:01,  7.64it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 14 files:  36%|███▌      | 5/14 [00:00<00:00, 23.43it/s]Fetching 14 files:  57%|█████▋    | 8/14 [00:00<00:00, 25.09it/s]Fetching 14 files:  71%|███████▏  | 10/14 [00:20<00:00, 25.09it/s]Fetching 14 files:  79%|███████▊  | 11/14 [01:28<00:35, 11.97s/it]Fetching 14 files:  86%|████████▌ | 12/14 [01:31<00:21, 10.51s/it]Fetching 14 files: 100%|██████████| 14/14 [01:36<00:00,  7.86s/it]Fetching 14 files: 100%|██████████| 14/14 [01:36<00:00,  6.86s/it]

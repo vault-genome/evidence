@@ -1,0 +1,4 @@
+sagvd: vcs.revision=bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295 vcs.modified=false 
+acp-compute: vcs.revision=bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295 vcs.modified=false 
+acpctl: vcs.revision=bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295 vcs.modified=false 
+keygen: vcs.revision=bb4d4e7ab0d6f7c01cd53c8481cf0d089ed20295 vcs.modified=false 

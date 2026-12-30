@@ -1,0 +1,22 @@
+[
+    {
+        "OutputKey": "Stamp",
+        "OutputValue": "20261230T003108Z"
+    },
+    {
+        "OutputKey": "InstanceId",
+        "OutputValue": "i-0ce07520e79fd7fa0"
+    },
+    {
+        "OutputKey": "PublicIp",
+        "OutputValue": "18.191.169.135"
+    },
+    {
+        "OutputKey": "SshCommand",
+        "OutputValue": "ssh ubuntu@18.191.169.135"
+    },
+    {
+        "OutputKey": "ConsoleCommand",
+        "OutputValue": "aws ec2 get-console-output --region us-east-2 --instance-id i-0ce07520e79fd7fa0 --latest --output text"
+    }
+]

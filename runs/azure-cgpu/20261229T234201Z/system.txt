@@ -1,0 +1,6 @@
+Linux vg-cgpu-20261229t234201z 7.0.0-1026-azure-fde #26~24.04.1-Ubuntu SMP PREEMPT Fri Dec 11 20:45:43 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+Ubuntu 24.04.5 LTS
+secure boot: SecureBoot enabled
+40
+               total        used        free      shared  buff/cache   available
+Mem:             313           3         309           0           3         309

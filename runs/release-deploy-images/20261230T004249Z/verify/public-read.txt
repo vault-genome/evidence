@@ -1,0 +1,4 @@
+  ghcr.io/vault-genome/sagvd@sha256:cd29eafb8e65054f242d0354f23f546b2e132078fa72cbd75c3e17b6939e12ec: anonymous manifest HTTP 200
+  ghcr.io/vault-genome/acp-compute@sha256:7f2b993daca1f2a0aef3b817e17e563bbdeae094c541366d3db1ddf137f8026b: anonymous manifest HTTP 200
+  ghcr.io/vault-genome/sagvd-fips@sha256:bfc2b1370e11afc3f4445c54c4bd430119012e0ba48e449d831e151e254fd602: anonymous manifest HTTP 200
+  ghcr.io/vault-genome/acp-compute-fips@sha256:3f18a41f52a11a63b3a3e8ace56819787ab64468d4d23c368a138a2f97d1fc87: anonymous manifest HTTP 200

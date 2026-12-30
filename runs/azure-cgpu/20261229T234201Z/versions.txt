@@ -1,0 +1,1 @@
+acpctl 0.0.0-dev (commit bb4d4e7ab0d6) fips140=off module=latest enforced=false
