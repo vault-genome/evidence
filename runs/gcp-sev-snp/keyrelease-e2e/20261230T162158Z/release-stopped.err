@@ -1,0 +1,1 @@
+{"time":"2026-12-30T16:23:54.795434825Z","level":"ERROR","msg":"sagvd crosscloud-restore: terminated with error","err":"authority[attestation_denied]: kms.CoordinateRestore: policy denied key release: operator stop in force (revocation serial 2): e2e: operator stop"}

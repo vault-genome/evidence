@@ -1,0 +1,13 @@
+Warning: Permanently added 'compute.8289126755061003892' (ED25519) to the list of known hosts.
+ssh: connect to host 35.223.201.75 port 22: Connection refused
+
+Recommendation: To check for possible causes of SSH connectivity issues and get
+recommendations, rerun the ssh command with the --troubleshoot option.
+
+gcloud compute ssh vg-button-20261230t180816z --project=rats-probe --zone=us-central1-c --troubleshoot
+
+Or, to investigate an IAP tunneling issue:
+
+gcloud compute ssh vg-button-20261230t180816z --project=rats-probe --zone=us-central1-c --troubleshoot --tunnel-through-iap
+
+ERROR: (gcloud.compute.ssh) [/usr/bin/ssh] exited with return code [255].

@@ -1,0 +1,12 @@
+{
+  "escrow_key": "ef68715860180703",
+  "suite": "hpke-x25519-v2",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VuAyEAe8lUeO7z7yn0G5NJHPs14iY8qO+H7cWnNrX0oPGRoxM=\n-----END PUBLIC KEY-----\n",
+  "tee": "azure-cgpu",
+  "measurement_hex": "6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48",
+  "source": "generated",
+  "sealed_path": "escrow.sealed",
+  "public_path": "escrow.pem",
+  "recovery_key": "1007658d1478c363",
+  "recovery_path": "escrow.recovery.json"
+}

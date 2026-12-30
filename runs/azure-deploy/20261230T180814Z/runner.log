@@ -1,0 +1,16 @@
+18:08:14 == 1. deploy.sh, as a person runs it (release v0.17.1, westeurope, resource group vg-button-20261230t180814z)
+18:13:27 deploy.sh took 313 s; the hosts that the verifier refused on the way: 0
+18:13:27 deployed v0.17.1 on vaultgenome (vg-button-20261230t180814z, westeurope, 20.56.115.70); 16 audit events after the first job
+18:13:27 == 2. the power cut four times in a row: the same VM, a fresh boot, and the services come back by themselves after each
+18:14:08 back after power cut 1 in 39 s: the session opened on this boot
+18:14:46 back after power cut 2 in 38 s: the session opened on this boot
+18:15:24 back after power cut 3 in 38 s: the session opened on this boot
+18:16:08 back after power cut 4 in 44 s: the session opened on this boot
+18:16:08 == 3. stopped as the portal stops it, and started on the host that Azure then chooses
+18:17:28 back after the stop in 80 s: the session opened on this boot
+18:17:28 == 4. moved to another host
+18:19:36 after the move the verifier refuses the host that Azure gave; the VM moves on (1 of 5)
+18:22:07 back after the move in 279 s: the session opened on this boot
+18:22:16 2 of 2 services active
+18:22:16 == 5. a second gate job over ssh, and the chain verified across the restarts
+18:22:45 second job: status=succeeded gate=EXACT rung=0 fixtures=6 n_exact=6 max_abs_err=0 signer=sagvd-authority-demo; the chain verifies, 47 events (was 16); the chips under the sessions: 3af476aa58d9755c 346bf76c1291b337

@@ -1,0 +1,14 @@
+{
+  "status": "failed",
+  "error": {
+    "category": "integrity",
+    "code": "attestation_denied",
+    "message": "integrity[attestation_denied]: kms.CoordinateRestore: destination Evidence does not verify for the presented recipient key and suite under this nonce: integrity[attestation_denied]: gcp-sev: TCB floor: reported TCB snp 0x1f below 0x20 (sev_snp.tcb_floor)"
+  },
+  "handshake_request_id": "xcc-req-95e96a1304bdef8e7ca4ca45a5ff7462",
+  "handshake_audit_id": "xcc-evt-000000000000000b",
+  "crypto_profile": "fips",
+  "audit_chain_length": 12,
+  "audit_tip": "4d2b4cfc0afa594cbc2c411291becf5512b5ae9f4f7b6305b88292072008afe8",
+  "operator_stop_serial": 3
+}

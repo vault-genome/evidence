@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "error": {
+    "category": "authority",
+    "code": "attestation_denied",
+    "message": "authority[attestation_denied]: kms.CoordinateRestore: policy denied key release: destination measurement not in allow-list for \"gcp-sev-snp\""
+  },
+  "handshake_request_id": "xcc-req-9c536a4de1ef2584b2d6813f11ea8367",
+  "handshake_audit_id": "xcc-evt-0000000000000005",
+  "attestation_audit_id": "xcc-evt-0000000000000006",
+  "destination_measurement_hex": "b75f6e56a86f413908335199014c353d8351d223b0acae723433333caaa34b4b8b14aa232372d1ac0544e157dd057bf7",
+  "crypto_profile": "fips",
+  "audit_chain_length": 7,
+  "audit_tip": "ff8cf3af60855d1b8fc0ba99af693bc17c17ebc309cecbc1079ed69bbcea666c",
+  "operator_stop_serial": 1
+}

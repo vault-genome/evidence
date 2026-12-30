@@ -1,0 +1,7 @@
+instance=vg-button-20261230t180818z
+zone=us-central1-c
+machine=n2d-standard-4
+platform=sev-snp
+release=v0.17.1
+sealer=auto
+captured=20261230T180818Z

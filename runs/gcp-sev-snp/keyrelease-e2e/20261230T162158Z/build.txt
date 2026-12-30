@@ -1,0 +1,4 @@
+sagvd: GOFIPS140=v1.0.0-c2097c7c vcs.revision=d975b670586d0b79772fa7739404612f14ffb0fa 
+acp-bootstrap: GOFIPS140=v1.0.0-c2097c7c vcs.revision=d975b670586d0b79772fa7739404612f14ffb0fa 
+acpctl: GOFIPS140=v1.0.0-c2097c7c vcs.revision=d975b670586d0b79772fa7739404612f14ffb0fa 
+keygen: GOFIPS140=v1.0.0-c2097c7c vcs.revision=d975b670586d0b79772fa7739404612f14ffb0fa 

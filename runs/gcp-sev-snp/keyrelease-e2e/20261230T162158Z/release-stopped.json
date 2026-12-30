@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "error": {
+    "category": "authority",
+    "code": "attestation_denied",
+    "message": "authority[attestation_denied]: kms.CoordinateRestore: policy denied key release: operator stop in force (revocation serial 2): e2e: operator stop"
+  },
+  "handshake_request_id": "xcc-req-89b55961e8a7295ecaf90aadeb309e62",
+  "handshake_audit_id": "xcc-evt-0000000000000008",
+  "attestation_audit_id": "xcc-evt-0000000000000009",
+  "destination_measurement_hex": "b75f6e56a86f413908335199014c353d8351d223b0acae723433333caaa34b4b8b14aa232372d1ac0544e157dd057bf7",
+  "crypto_profile": "fips",
+  "audit_chain_length": 10,
+  "audit_tip": "a4fefd403beb0ac566ec9865201131ef5ebc0cf1dee936054e3574092da5ad4f",
+  "operator_stop_serial": 2
+}

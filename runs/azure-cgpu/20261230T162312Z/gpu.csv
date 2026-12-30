@@ -1,0 +1,2 @@
+name, driver_version, vbios_version, uuid, memory.total [MiB]
+NVIDIA H100 NVL, 595.112.13, 96.00.9F.00.04, GPU-cf37af07-99d1-82d0-3683-63c7421b78f2, 95830 MiB

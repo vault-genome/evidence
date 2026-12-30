@@ -1,0 +1,5 @@
+release: v0.17.1
+verified at: 2026-12-30T18:08:18Z by (an account of whoever runs the kit) on Darwin arm64
+cosign: v3.1.3 (/opt/homebrew/bin/cosign)
+slsa-verifier: 2.7.1 (/opt/homebrew/bin/slsa-verifier)
+gcloud: Google Cloud SDK 584.0.0

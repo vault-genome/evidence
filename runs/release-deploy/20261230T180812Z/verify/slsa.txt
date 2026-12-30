@@ -1,0 +1,136 @@
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact checksums-v0.17.1.txt: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact sagvd: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-compute: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-bootstrap: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact sagvd-fips: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-compute-fips: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl-fips: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-bootstrap-fips: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen-fips: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl-linux-arm64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl-darwin-amd64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl-darwin-arm64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl-windows-amd64.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acpctl-windows-arm64.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen-linux-arm64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen-darwin-amd64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen-darwin-arm64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen-windows-amd64.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact acp-keygen-windows-arm64.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vgconsole-linux-arm64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vgconsole-darwin-amd64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vgconsole-darwin-arm64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vgconsole-windows-amd64.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vgconsole-windows-arm64.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vgconsole-linux-amd64: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact Vault-Genome-v0.17.1.dmg: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact Vault-Genome-v0.17.1-setup.exe: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vault-genome_0.17.1_amd64.deb: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vault-genome_0.17.1_arm64.deb: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vaultgenome-0.17.1-py3-none-any.whl: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact vaultgenome-0.17.1.tar.gz: PASSED
+
+PASSED: SLSA verification passed
+Verified build using builder "https://github.com/slsa-framework/slsa-github-generator/.github/workflows/generator_generic_slsa3.yml@refs/tags/v2.1.0" at commit d975b670586d0b79772fa7739404612f14ffb0fa
+Verifying artifact genome-worker-v0.17.1.tar.gz: PASSED
+
+PASSED: SLSA verification passed

@@ -1,0 +1,13 @@
+== 16:31:03 the guest
+== 16:31:03 vTPM: the HCL report (NV index 0x01400001) = SEV-SNP report + runtime data
+== 16:31:07 this chip's VCEK and chain from Azure IMDS (THIM)
+== 16:31:07 vTPM: the HCL attestation key and two quotes with our nonces
+quote 1: exit 0, 145 message bytes, 256 signature bytes
+quote 2: exit 0, 145 message bytes, 256 signature bytes
+== 16:31:07 the H100: its report over nonce 1, and NVIDIA's word on it
+nras exit=0
+== 16:31:08 the 7B genome path on the confidential GPU
+base_repo=Qwen/Qwen2.5-7B-Instruct base_rev=a09a35458c702b33eeacc393d103063234e8bc28
+finetune exit=0
+elapsed_seconds=418
+== CAPTURE DONE

@@ -1,0 +1,22 @@
+Started acp-compute.service - Vault Genome worker (acp-compute), release v0.17.1.
+{"time":"2026-12-30T18:12:24.071169547Z","level":"INFO","msg":"acp-compute starting","version":"v0.17.1","commit":"d975b670586d0b79772fa7739404612f14ffb0fa","config_path":"/etc/vaultgenome/acp-compute.json","vault_address":"127.0.0.1:9443","workload_descriptor":"acp-compute-gcp-deploy-v1"}
+{"time":"2026-12-30T18:12:24.760687667Z","level":"INFO","msg":"worker signing identity","kid":"acp-compute-worker-demo","pubkey_hex":"50d65b3aceea03680c9bf4a50ca0c1f17a4f0c782bb5d3c7fe5e1677dcacdf0f"}
+{"time":"2026-12-30T18:12:24.760734647Z","level":"INFO","msg":"acp-compute tee.provider auto: the family is the host's to say","resolved_from":"tdx_guest","tee_provider":"gcp-tdx"}
+{"time":"2026-12-30T18:12:24.760766437Z","level":"INFO","msg":"worker TEE identity","tee_provider":"gcp-tdx","measurement_hex":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_provider":"gcp-tdx","peer_verifier":"builtin"}
+{"time":"2026-12-30T18:12:24.760776134Z","level":"INFO","msg":"genome door","command":["/var/lib/vaultgenome/venv/bin/python3","-m","vg_genome","door","--stdin-genome","--base","/var/lib/vaultgenome/base","--device","cpu"],"timeout_seconds":300}
+{"time":"2026-12-30T18:12:25.088334009Z","level":"INFO","msg":"health server listening","addr":"127.0.0.1:9082"}
+{"time":"2026-12-30T18:12:25.521177236Z","level":"INFO","msg":"return-path session opened","peer_measurement":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_evidence_type":"application/vnd.veraison.tsm-report+json","peer_evidence_bytes":10704,"handshake_ms":424,"ready_at":"2026-12-30T18:12:25.521017849Z"}
+{"time":"2026-12-30T18:12:30.255485838Z","level":"INFO","msg":"return-path session opened","peer_measurement":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_evidence_type":"application/vnd.veraison.tsm-report+json","peer_evidence_bytes":10704,"handshake_ms":91,"ready_at":"2026-12-30T18:12:30.255346669Z"}
+Stopping acp-compute.service - Vault Genome worker (acp-compute), release v0.17.1...
+{"time":"2026-12-30T18:12:30.353341034Z","level":"INFO","msg":"acp-compute stopped"}
+acp-compute.service: Deactivated successfully.
+Stopped acp-compute.service - Vault Genome worker (acp-compute), release v0.17.1.
+acp-compute.service: Consumed 4.755s CPU time.
+Started acp-compute.service - Vault Genome worker (acp-compute), release v0.17.1.
+{"time":"2026-12-30T18:12:32.452733244Z","level":"INFO","msg":"acp-compute starting","version":"v0.17.1","commit":"d975b670586d0b79772fa7739404612f14ffb0fa","config_path":"/etc/vaultgenome/acp-compute.json","vault_address":"127.0.0.1:9443","workload_descriptor":"acp-compute-gcp-deploy-v1"}
+{"time":"2026-12-30T18:12:33.144548278Z","level":"INFO","msg":"worker signing identity","kid":"acp-compute-worker-demo","pubkey_hex":"50d65b3aceea03680c9bf4a50ca0c1f17a4f0c782bb5d3c7fe5e1677dcacdf0f"}
+{"time":"2026-12-30T18:12:33.144589367Z","level":"INFO","msg":"acp-compute tee.provider auto: the family is the host's to say","resolved_from":"tdx_guest","tee_provider":"gcp-tdx"}
+{"time":"2026-12-30T18:12:33.14460772Z","level":"INFO","msg":"worker TEE identity","tee_provider":"gcp-tdx","measurement_hex":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_provider":"gcp-tdx","peer_verifier":"builtin"}
+{"time":"2026-12-30T18:12:33.14462143Z","level":"INFO","msg":"genome door","command":["/var/lib/vaultgenome/venv/bin/python3","-m","vg_genome","door","--stdin-genome","--base","/var/lib/vaultgenome/base","--device","cpu"],"timeout_seconds":300}
+{"time":"2026-12-30T18:12:33.490490561Z","level":"INFO","msg":"health server listening","addr":"127.0.0.1:9082"}
+{"time":"2026-12-30T18:12:33.583945152Z","level":"INFO","msg":"return-path session opened","peer_measurement":"fcfee587821f9168d5bc8055a93a8f6d2f0495efabd2f8d0c543139bdbeeab9e13e6b97e24b016e29aae2901d393ab73","peer_evidence_type":"application/vnd.veraison.tsm-report+json","peer_evidence_bytes":10704,"handshake_ms":89,"ready_at":"2026-12-30T18:12:33.583768932Z"}

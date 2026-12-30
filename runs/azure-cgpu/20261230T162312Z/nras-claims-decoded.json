@@ -1,0 +1,96 @@
+{
+ "overall": {
+  "header": {
+   "kid": "nv-eat-kid-prod-20261230154222937-cf107353-eda4-4565-9008-3106f8115090",
+   "alg": "ES384"
+  },
+  "claims": {
+   "sub": "NVIDIA-PLATFORM-ATTESTATION",
+   "x-nvidia-ver": "4.0",
+   "nbf": 1798648267,
+   "iss": "https://nras.attestation.nvidia.com",
+   "x-nvidia-overall-att-result": true,
+   "submods": {
+    "GPU-0": [
+     "DIGEST",
+     [
+      "SHA-256",
+      "c345ca6fd8e884ba790b6265b96d54fd08b908c0b90a77cc7df7aef1e1f02690"
+     ]
+    ]
+   },
+   "eat_nonce": "0f53fabb44f6b7ac5f25e3b80483c4236faeba82fa19cd40774d019a5e268408",
+   "exp": 1798651867,
+   "iat": 1798648267,
+   "jti": "d4970d76-a9f1-41b7-89f6-a3efae6536a8"
+  }
+ },
+ "detached": {
+  "GPU-0": {
+   "header": {
+    "kid": "nv-eat-kid-prod-20261230154222937-cf107353-eda4-4565-9008-3106f8115090",
+    "alg": "ES384"
+   },
+   "claims": {
+    "x-nvidia-gpu-driver-rim-schema-validated": true,
+    "iss": "https://nras.attestation.nvidia.com",
+    "eat_nonce": "0f53fabb44f6b7ac5f25e3b80483c4236faeba82fa19cd40774d019a5e268408",
+    "x-nvidia-gpu-vbios-rim-signature-verified": true,
+    "x-nvidia-attester-claims": {},
+    "x-nvidia-mismatch-opaque-data-records": null,
+    "x-nvidia-gpu-vbios-rim-fetched": true,
+    "exp": 1798651867,
+    "x-nvidia-gpu-driver-rim-version-match": true,
+    "iat": 1798648267,
+    "ueid": "605674405589829930819544702460037100857222558690",
+    "jti": "e29d3869-c866-405c-a1e7-a459c7ccefe0",
+    "x-nvidia-gpu-attestation-report-nonce-match": true,
+    "x-nvidia-gpu-vbios-index-no-conflict": true,
+    "secboot": true,
+    "x-nvidia-gpu-driver-rim-cert-chain": {
+     "x-nvidia-cert-status": "valid",
+     "x-nvidia-cert-ocsp-nonce-matches": true,
+     "x-nvidia-cert-ocsp-response-valid": true,
+     "x-nvidia-cert-ocsp-status": "good",
+     "x-nvidia-cert-expiration-date": "2028-11-13T01:13:42Z",
+     "x-nvidia-cert-revocation-reason": null
+    },
+    "x-nvidia-gpu-vbios-rim-cert-chain": {
+     "x-nvidia-cert-status": "valid",
+     "x-nvidia-cert-ocsp-nonce-matches": true,
+     "x-nvidia-cert-ocsp-response-valid": true,
+     "x-nvidia-cert-ocsp-status": "good",
+     "x-nvidia-cert-expiration-date": "2028-03-11T23:38:13Z",
+     "x-nvidia-cert-revocation-reason": null
+    },
+    "x-nvidia-gpu-attestation-report-parsed": true,
+    "x-nvidia-gpu-attestation-report-cert-chain": {
+     "x-nvidia-cert-status": "valid",
+     "x-nvidia-cert-ocsp-nonce-matches": true,
+     "x-nvidia-cert-ocsp-response-valid": true,
+     "x-nvidia-cert-ocsp-status": "good",
+     "x-nvidia-cert-expiration-date": "9999-12-31T23:59:59Z",
+     "x-nvidia-cert-revocation-reason": null
+    },
+    "x-nvidia-gpu-driver-rim-signature-verified": true,
+    "x-nvidia-gpu-arch-check": true,
+    "x-nvidia-gpu-vbios-rim-version-match": true,
+    "x-nvidia-attestation-warning": null,
+    "nbf": 1798648267,
+    "x-nvidia-gpu-driver-version": "595.112.13",
+    "x-nvidia-gpu-driver-rim-measurements-available": true,
+    "x-nvidia-gpu-attestation-report-signature-verified": true,
+    "hwmodel": "GH100",
+    "dbgstat": "disabled",
+    "x-nvidia-gpu-driver-rim-fetched": true,
+    "x-nvidia-gpu-attestation-report-cert-chain-fwid-match": true,
+    "x-nvidia-gpu-claims-version": "4.0",
+    "oemid": "5703",
+    "x-nvidia-gpu-vbios-rim-schema-validated": true,
+    "measres": "success",
+    "x-nvidia-gpu-vbios-version": "96.00.9F.00.04",
+    "x-nvidia-gpu-vbios-rim-measurements-available": true
+   }
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "ok",
+  "decision_id": "e2e-decision-1",
+  "key_id": "genome-8fd8a95d8965-g0-33d8835505ad",
+  "destination_kind": "gcp-sev-snp",
+  "destination_measurement_hex": "b75f6e56a86f413908335199014c353d8351d223b0acae723433333caaa34b4b8b14aa232372d1ac0544e157dd057bf7",
+  "bundle_sha256": "34809bc0999c146fd0d2ba23106ac642685011a49f3e1a0f494ba04e284737f5",
+  "payload_sha256": "sha256:8fd8a95d8965afb901f340017b44d4b569899bda6ad7dc22774d6ef7ed0c7ca1",
+  "tree_sha256": "823f289b0d962b0d72760aeee77868708dda87c4553a66f25ad05009d380c17e",
+  "files": 3,
+  "bytes": 16777312,
+  "restore_seconds": 0.100384873,
+  "key_to_restored_seconds": 0.100861653,
+  "authorized_to_confirmed_seconds": 0.178484751,
+  "matched_operator_bundle": true,
+  "receipt_sha256": "5a91268d6f49092520197b8268e3779e34e530bbf26f8ad6cf1f559f79eb51a8",
+  "audit_id": "xcc-evt-0000000000000004",
+  "audit_chain_length": 4,
+  "audit_tip": "57f312a17b07cd377927b320ad4c7b595122eee3824a71cf840c11c7844d6bd1"
+}
