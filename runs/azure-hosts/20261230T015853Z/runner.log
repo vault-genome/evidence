@@ -1,0 +1,4 @@
+01:58:53 westeurope:1=8: Standard_DC2as_v5, resource group vg-hosts-20261230t015853z-westeurope
+02:00:53 westeurope-az1  genoa  SNP 0x17  microcode 0x54: 1 VMs on 1 chips
+02:00:53 westeurope-az1  genoa  SNP 0x1c  microcode 0x58: 7 VMs on 6 chips
+02:00:53 each of 8 VMs gave its report

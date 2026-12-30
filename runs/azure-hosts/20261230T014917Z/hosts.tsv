@@ -1,0 +1,13 @@
+datacenter	zone	vm	product	snp	microcode	report_version	chip
+eastus-az1	1	eastus-az1-1	milan	0x18	0xdb	3	111886f276299e68
+eastus-az1	1	eastus-az1-2	milan	0x18	0xdb	3	a2c1c69cf82068fe
+eastus-az1	1	eastus-az1-3	milan	0x1c	0xde	5	63d658f5cf138d21
+eastus-az1	1	eastus-az1-4	milan	0x18	0xdb	3	eef7545abb7275e0
+eastus-az3	3	eastus-az3-1	milan	0x18	0xdb	3	fc8f1ebcb055b538
+eastus-az3	3	eastus-az3-2	milan	0x18	0xdb	3	c01b533c8c066f70
+eastus-az3	3	eastus-az3-3	milan	0x18	0xdb	3	e5f46a006cfba4d2
+eastus-az3	3	eastus-az3-4	milan	0x18	0xdb	3	721d484fee98f9a7
+westeurope-az2	2	westeurope-az2-1	genoa	0x17	0x54	3	9b05e5c8a6ab5b28
+westeurope-az2	2	westeurope-az2-2	genoa	0x17	0x54	3	431506506af77127
+westeurope-az2	2	westeurope-az2-3	genoa	0x17	0x54	3	f226109a9889e28c
+westeurope-az2	2	westeurope-az2-4	genoa	0x1c	0x58	5	5a63204b3c1aa98e

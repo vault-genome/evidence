@@ -1,0 +1,8 @@
+01:49:17 eastus:1=4,3=4: Standard_DC2as_v5, resource group vg-hosts-20261230t014917z-eastus
+01:49:35 westeurope:2=4: Standard_DC2as_v5, resource group vg-hosts-20261230t014917z-westeurope
+01:51:35 eastus-az1  milan  SNP 0x18  microcode 0xdb: 3 VMs on 3 chips
+01:51:35 eastus-az1  milan  SNP 0x1c  microcode 0xde: 1 VMs on 1 chips
+01:51:35 eastus-az3  milan  SNP 0x18  microcode 0xdb: 4 VMs on 4 chips
+01:51:35 westeurope-az2  genoa  SNP 0x17  microcode 0x54: 3 VMs on 3 chips
+01:51:35 westeurope-az2  genoa  SNP 0x1c  microcode 0x58: 1 VMs on 1 chips
+01:51:35 each of 12 VMs gave its report

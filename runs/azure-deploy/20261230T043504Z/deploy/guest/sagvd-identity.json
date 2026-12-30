@@ -1,0 +1,58 @@
+{
+  "authority_kid": "sagvd-authority-demo",
+  "authority_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAASBLNS1nk9FExLD06twr53k2FGowoczxUOB5i+Kvjf8=\n-----END PUBLIC KEY-----\n",
+  "authority_signature_suite": "ed25519",
+  "tee_provider": "azure-sev-snp",
+  "tee_measurement_hex": "6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48",
+  "sealer": "tpm2",
+  "vtpm": {
+    "pcrs": [
+      "sha256:0,1,2,3,4,5,6,7,8,9,11,12,13,14"
+    ],
+    "pcr_digest_hex": "7d97098222c0619abf5ca533d5c564facbacc97e1f73712d4848d97a19eb31ba"
+  },
+  "sev_snp_policy": {
+    "bulletins_read_on": "2026-12-25",
+    "floors": {
+      "Bergamo/Siena": "snp 0x1b microcode 0x1b, mitigation vector bits 0x3, alias check, ECC",
+      "Genoa": "snp 0x1b microcode 0x56, mitigation vector bits 0x3, alias check, ECC",
+      "Genoa-X": "snp 0x1b microcode 0x51, mitigation vector bits 0x3, alias check, ECC",
+      "Milan": "bootloader 0x3 snp 0x1e microcode 0xde, mitigation vector bits 0x42, alias check, ECC",
+      "Milan-X": "bootloader 0x3 snp 0x1e microcode 0x47, mitigation vector bits 0x42, alias check, ECC",
+      "Turin": "snp 0x6 microcode 0x75, mitigation vector bits 0x237, ECC",
+      "Turin Dense": "snp 0x6 microcode 0x66, mitigation vector bits 0x237, ECC"
+    },
+    "accept_without": [
+      "AMD-SB-3037",
+      "AMD-SB-3038",
+      "AMD-SB-3059",
+      "AMD-SB-3061"
+    ]
+  },
+  "audit_kid": "sagvd-audit-demo",
+  "audit_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAm/Wr8Q6LYtm/RVF3dsWqzWL8jYbjnNH7OCILfbNXwxs=\n-----END PUBLIC KEY-----\n",
+  "audit_signature_suite": "ed25519",
+  "policy_version": "gate-policy/v1;atol=0.01;rtol=0.001;outliers=0",
+  "policy_profiles": [
+    "gate"
+  ],
+  "crypto_profile": "general",
+  "kem_suites": [
+    "hpke-x25519-v2",
+    "hpke-p384-v2",
+    "hpke-mlkem768-v2",
+    "hpke-mlkem1024-p384-v2",
+    "hpke-xwing-v2"
+  ],
+  "signature_suite": "ed25519",
+  "signature_suites": [
+    "ed25519",
+    "ecdsa-p384-sha384",
+    "ml-dsa-87"
+  ],
+  "fips140": {
+    "enabled": false,
+    "enforced": false,
+    "version": "latest"
+  }
+}

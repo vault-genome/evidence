@@ -1,0 +1,9 @@
+datacenter	zone	vm	product	snp	microcode	report_version	chip
+westeurope-az1	1	westeurope-az1-1	genoa	0x1c	0x58	5	9226ca266fe49712
+westeurope-az1	1	westeurope-az1-2	genoa	0x1c	0x58	5	0cb310120b5a7f90
+westeurope-az1	1	westeurope-az1-3	genoa	0x1c	0x58	5	d44edad74e66634e
+westeurope-az1	1	westeurope-az1-4	genoa	0x1c	0x58	5	6a918e873ace9023
+westeurope-az1	1	westeurope-az1-5	genoa	0x1c	0x58	5	e6a20438cd687fa0
+westeurope-az1	1	westeurope-az1-6	genoa	0x17	0x54	3	eb84855513fb1545
+westeurope-az1	1	westeurope-az1-7	genoa	0x1c	0x58	5	078dddc579e598b5
+westeurope-az1	1	westeurope-az1-8	genoa	0x1c	0x58	5	e6a20438cd687fa0

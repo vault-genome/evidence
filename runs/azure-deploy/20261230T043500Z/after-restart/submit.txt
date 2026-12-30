@@ -1,0 +1,2 @@
+job 00371b7d5e697b1a089acab1f3a1a4e6 submitted
+status=succeeded gate=EXACT rung=0 fixtures=6 n_exact=6 max_abs_err=0 signer=sagvd-authority-demo

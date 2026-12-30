@@ -1,0 +1,14 @@
+a78e6eb088d12e4c80eca6d0f244ce9adfd924cf44fd90efd55cced81cb82eb1  ./eastus-az1-1/snp-report.bin
+46fe6d306111f1881935fed0fd0276c3d6effc40a0862dd4bdb803791c6ab213  ./eastus-az1-2/snp-report.bin
+cbfd7c9d86cb198b3f11bed91b25bcc9aabc9d3b398369da37e3287a0bd71a8d  ./eastus-az1-3/snp-report.bin
+a1cf44bb638e767f625e702c2b118f8afbb99fd7b7e458af9de1583204619e01  ./eastus-az1-4/snp-report.bin
+2052350465686185914fc764c9c2c9dfeeddbecd64ae0476428c7161615f12ad  ./eastus-az3-1/snp-report.bin
+082527137472e9de0f4000874b8164a3cc10f5e76d8d30be1a3a9db55f3c16de  ./eastus-az3-2/snp-report.bin
+a7d7a7adfffa03b102841f42abab39a7aca289c609129cf15b2146eaf4da84cf  ./eastus-az3-3/snp-report.bin
+9ecdda4331cfe0df097423ef9ff5ec8c6f97cec965e56ab20c88c0e79e26da0d  ./eastus-az3-4/snp-report.bin
+2b3dead5d99a44688dabd798d4648720472c91d621bc840f5f296b72eac9d6a4  ./hosts.tsv
+e52c06bb5fe7dc79d2228ae21ca4b1b1cbf933c1b71457b76b0d89e0d2ce33b5  ./runner.log
+a0608da8828067f5a001ccb7466cd1efbb3dd5a0f2dadcae6f909cbcf32b3b98  ./westeurope-az2-1/snp-report.bin
+cc1c0fe4294931020b07b9fe6f9ea3aceefae6f45e12bd0217b35a664326473e  ./westeurope-az2-2/snp-report.bin
+62ecf931f301546586882d22116c6efd190b08ddf85a0634232fa2d7c80d0020  ./westeurope-az2-3/snp-report.bin
+6a33e6db965baabb2b7430da0afa0e0dbdcb5396e432aa70b471f7454503647c  ./westeurope-az2-4/snp-report.bin

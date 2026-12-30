@@ -1,0 +1,6 @@
+8857324e6ab4794002d82730bc11ac8d0e4f9af1613a91f6b99218c6a9a6cd0f  ./hosts.tsv
+412e9825343277f70d8b699bc3e7af741b4d473f7a0d135e56070a112c569eb3  ./runner.log
+cc5d65d5c5f097b5bd194687612a9159989de51e89c5239d59e5406942dbb09c  ./westeurope-az3-1/snp-report.bin
+3d1e13a474237a6ab877a8251ff68bdfa24ce12dd74c48d2dae0763bed5dfcb0  ./westeurope-az3-2/snp-report.bin
+0c3e84525fa1c632b904761bcc5ab426ec27eb99e462a1919cfd9d5c2c95dd64  ./westeurope-az3-3/snp-report.bin
+ca442f92b6b5aa868b0233f4115146b32c22eda36b4b313d85ba6c5f2e0e1e82  ./westeurope-az3-4/snp-report.bin

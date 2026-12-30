@@ -1,0 +1,68 @@
+{
+  "schema": "vault-genome/acpctl-provision/v1",
+  "role": "both",
+  "phase": "complete",
+  "out": "/etc/vaultgenome",
+  "provider": "auto",
+  "peer_provider": "azure-sev-snp",
+  "sealer": "auto",
+  "binaries": {
+    "acp-compute": "/opt/vaultgenome/bin/acp-compute",
+    "keygen": "/opt/vaultgenome/bin/acp-keygen",
+    "sagvd": "/opt/vaultgenome/bin/sagvd"
+  },
+  "secrets": "/etc/vaultgenome/secrets",
+  "configs": {
+    "acp-compute": "/etc/vaultgenome/acp-compute.json",
+    "sagvd": "/etc/vaultgenome/sagvd.json"
+  },
+  "configs_sha256": {
+    "acp-compute": "7b5f8d4f548c00e488456749c12eaab251f2a48412a4e7128da32e31f13bbcdf",
+    "sagvd": "f83e74a1393a2572d407329d6a130c6bcdf53f862168f93b17d16b5b5e9c1287"
+  },
+  "pins": {
+    "vault": "/etc/vaultgenome/pins/vault.measurement",
+    "worker": "/etc/vaultgenome/pins/worker.measurement"
+  },
+  "amd_cert_chain": "/etc/vaultgenome/amd-milan-genoa-cert_chain.pem",
+  "vault": {
+    "provider": "azure-sev-snp",
+    "measurement_hex": "6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48",
+    "sealer": "tpm2",
+    "vtpm_pcr_digest_hex": "7d97098222c0619abf5ca533d5c564facbacc97e1f73712d4848d97a19eb31ba",
+    "vtpm_pcrs": "sha256:0,1,2,3,4,5,6,7,8,9,11,12,13,14",
+    "audit_kid": "sagvd-audit-demo",
+    "audit_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAm/Wr8Q6LYtm/RVF3dsWqzWL8jYbjnNH7OCILfbNXwxs=\n-----END PUBLIC KEY-----\n",
+    "authority_kid": "sagvd-authority-demo",
+    "authority_public_key_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAASBLNS1nk9FExLD06twr53k2FGowoczxUOB5i+Kvjf8=\n-----END PUBLIC KEY-----\n",
+    "identity_file": "/etc/vaultgenome/sagvd-identity.json"
+  },
+  "worker": {
+    "provider": "azure-sev-snp",
+    "measurement_hex": "6587d41e46995d71808f7d92d859e0ed093bea3c55a342c866a20cd1a213ae4e20241bdbc44d5255222da65cce1c7f48",
+    "sealer": "tpm2",
+    "vtpm_pcr_digest_hex": "7d97098222c0619abf5ca533d5c564facbacc97e1f73712d4848d97a19eb31ba",
+    "vtpm_pcrs": "sha256:0,1,2,3,4,5,6,7,8,9,11,12,13,14",
+    "identity_file": "/etc/vaultgenome/acp-compute-identity.json"
+  },
+  "api_token_file": "/etc/vaultgenome/operator/api_token",
+  "sealed": {
+    "acp-compute": [
+      "keys.worker_signing.seed_path",
+      "keys.session_sealing.material_path",
+      "vault.tls.client_key"
+    ],
+    "sagvd": [
+      "keys.authority_signing.seed_path",
+      "keys.session_sealing.material_path",
+      "keys.audit_signing.seed_path",
+      "vault.tls.server_key",
+      "http_api.bearer_token_file"
+    ]
+  },
+  "next": [
+    "/opt/vaultgenome/bin/sagvd -config /etc/vaultgenome/sagvd.json",
+    "/opt/vaultgenome/bin/acp-compute -config /etc/vaultgenome/acp-compute.json",
+    "acpctl genome seal --content-dir \u003cgenome\u003e --output /var/lib/vaultgenome/genomes/gen-0.genome --key-out /var/lib/vaultgenome/genomes/gen-0.key"
+  ]
+}

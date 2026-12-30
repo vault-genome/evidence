@@ -1,0 +1,4 @@
+== metrics; then the audit log verified under the operator's key with both services paused, and the chip as the verifier read it
+== emit
+VG DEPLOY DONE 20261230T020401Z size=90252 sha256=83c3f12fe225757060184c79fb3d5487d02e5c386c49fe87808cda2233873bd7 lines=1188
+disabled
